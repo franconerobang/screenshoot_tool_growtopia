@@ -1,0 +1,1 @@
+CreateObject("WScript.Shell").Run """C:\Users\franco\AppData\Local\Programs\Python\Python314\pythonw.exe"" ""D:\02_Coding\screenshoot_tool_growtopia\screenshot_tool_growtopia.py""", 0, False
